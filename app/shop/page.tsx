@@ -9,7 +9,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Shop',
-  description: 'Artisanal dark chocolate for couples — single boxes and bundles infused with ancient botanicals.',
+  description: 'Artisanal dark chocolate for couples — single boxes and bundles infused with traditional botanicals.',
   alternates: { canonical: '/shop' },
 }
 
