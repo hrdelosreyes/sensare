@@ -9,7 +9,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: { absolute: 'Dark Chocolate for Couples | Sensarè Chocolates' },
-  description: 'Sensarè crafts artisanal Davao dark chocolate infused with ancient botanicals — made for couples to slow down, reconnect, and make the evening theirs.',
+  description: 'Sensarè crafts artisanal Davao dark chocolate infused with traditional botanicals — made for couples to slow down, reconnect, and make the evening theirs.',
   alternates: { canonical: '/' },
 }
 
@@ -56,7 +56,7 @@ export default async function HomePage() {
             Two Hearts.<br />One Indulgence.
           </h1>
           <p style={{ fontFamily: 'PlayfairDisplay', fontSize: 18, color: 'var(--cream-dim)', lineHeight: 1.8, maxWidth: 520, margin: '0 auto 40px' }}>
-            Artisanal dark chocolate infused with ancient botanicals — crafted to slow you down, reconnect, and make the evening yours.
+            Artisanal dark chocolate infused with traditional botanicals — crafted to slow you down, reconnect, and make the evening yours.
           </p>
           <div style={{ display: 'flex', gap: 16, justifyContent: 'center', flexWrap: 'wrap' }}>
             <Link href="/shop" style={{ padding: '16px 40px', background: 'var(--rose-gold)', color: 'var(--espresso)', fontFamily: 'PlayfairDisplay', fontWeight: 700, fontSize: 14, letterSpacing: 2, textTransform: 'uppercase', textDecoration: 'none', borderRadius: 2 }}>
@@ -153,14 +153,14 @@ export default async function HomePage() {
           <Image src="/Asset 3.png" alt="" fill sizes="110vw" loading="eager" style={{ objectFit: 'contain' }} />
         </div>
         <p style={{ fontFamily: 'Allura', fontSize: 30, color: 'var(--rose-gold)', marginBottom: 12 }}>What's Inside</p>
-        <h2 style={{ fontFamily: 'PlayfairDisplay', fontWeight: 700, fontSize: 28, color: 'var(--cream)', marginBottom: 40 }}>Ancient Botanicals. Modern Love.</h2>
+        <h2 style={{ fontFamily: 'PlayfairDisplay', fontWeight: 700, fontSize: 28, color: 'var(--cream)', marginBottom: 40 }}>Davao Cacao. Honest Botanicals.</h2>
         <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: 16, maxWidth: 800, margin: '0 auto' }}>
           {[
             { name: 'Davao Dark Chocolate', desc: '60% cacao, bold & complex' },
             { name: 'Damiana', desc: 'Traditional herb for balance and vitality' },
             { name: 'Maca Root', desc: 'Andean superfood for vitality' },
             { name: 'Ashwagandha', desc: 'Adaptogen for calm and stress relief' },
-            { name: 'Ceylon Cinnamon', desc: 'Warming spice, enhances circulation' },
+            { name: 'Ceylon Cinnamon', desc: 'Warming spice with a sweet finish' },
             { name: 'Vegan', desc: 'No dairy, no animal products' },
           ].map(item => (
             <div key={item.name} style={{ padding: '20px 28px', background: 'var(--sage-tint)', border: '1px solid rgba(71,107,102,0.25)', borderRadius: 2, minWidth: 180, flex: '1 1 180px' }}>

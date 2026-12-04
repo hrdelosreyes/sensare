@@ -11,9 +11,9 @@ const faqs = [
   {
     category: 'Usage',
     items: [
-      { q: 'How do we enjoy Sensarè?', a: 'Share it as a ritual — 30 minutes to 1 hour before your time together. Follow the 5-step Sensarè Ritual for the full experience.' },
+      { q: 'How do we enjoy Sensarè?', a: 'Share it slowly, as a ritual for your evening together. Follow the 5-step Sensarè Ritual for the full experience.' },
       { q: 'How many pieces per person?', a: 'One heart-shaped piece per partner, per session. That\'s one full box shared between two people.' },
-      { q: 'When will we feel the effects?', a: 'Most couples notice a shift in mood and relaxation within 30–45 minutes. The botanicals work gradually — they\'re not stimulants.' },
+      { q: 'What makes Sensarè different from regular chocolate?', a: 'It\'s made to be shared slowly. Each box pairs 60% Davao dark chocolate with traditionally used botanicals and a five-step ritual — a reason to put the phones down and spend the evening together.' },
     ],
   },
   {

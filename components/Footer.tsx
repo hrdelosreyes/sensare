@@ -67,7 +67,7 @@ export default function Footer() {
         <div>
           <Image src="/logo-sensare.png" alt="Sensarè" width={80} height={80} style={{ objectFit: 'contain', marginBottom: 12 }} />
           <p style={{ fontFamily: 'PlayfairDisplay', fontSize: 13, color: 'var(--text-muted)', lineHeight: 1.7 }}>
-            Artisanal dark chocolate infused with ancient botanicals. Handcrafted in the Philippines.
+            Artisanal dark chocolate infused with traditional botanicals. Handcrafted in the Philippines.
           </p>
         </div>
 

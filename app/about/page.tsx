@@ -4,7 +4,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Our Story',
-  description: 'Sensarè was born from a desire to slow down and reconnect. Handcrafted in the Philippines with Davao cacao and ancient botanicals.',
+  description: 'Sensarè was born from a desire to slow down and reconnect. Handcrafted in the Philippines with Davao cacao and traditional botanicals.',
   alternates: { canonical: '/about' },
 }
 
@@ -39,7 +39,7 @@ export default function AboutPage() {
           The ritual came next. Not just eating chocolate — but unwrapping it slowly, savoring it together, talking. Creating a space where two people could actually arrive in the same room. That felt like the real product.
         </p>
         <p style={{ fontFamily: 'PlayfairDisplay', fontSize: 16, color: 'var(--cream-dim)', lineHeight: 1.9, marginBottom: 48 }}>
-          We're Filipino. We believe in the ritual of sharing food — <em>kain tayo</em> as an act of care. Sensarè is that spirit, expressed through the finest cacao from Davao — the cacao capital of the Philippines — and the wisdom of ancient botanicals from around the world.
+          We're Filipino. We believe in the ritual of sharing food — <em>kain tayo</em> as an act of care. Sensarè is that spirit, expressed through the finest cacao from Davao — the cacao capital of the Philippines — and the wisdom of traditional botanicals from around the world.
         </p>
 
         <div style={{ border: '1px solid rgba(164,82,63,0.2)', borderRadius: 4, padding: '36px 40px', background: 'var(--mocha)', marginBottom: 48 }}>
