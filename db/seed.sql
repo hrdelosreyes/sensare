@@ -6,7 +6,7 @@ insert into sensare_products (slug, name, tagline, description, price_php, compa
   'two-hearts',
   'Two Hearts',
   'One Box. Shared by Two.',
-  'Two heart-shaped pieces of 60% Davao dark chocolate, infused with damiana, maca, and ashwagandha — botanicals cherished for centuries for vitality and balance. One piece each, shared 30 minutes before your evening together.',
+  'Two heart-shaped pieces of 60% Davao dark chocolate, crafted with damiana, maca, ashwagandha and Ceylon cinnamon. One piece each, savoured slowly at the start of your evening together — phones down, just the two of you.',
   295, null, 0, 1
 ),
 (
